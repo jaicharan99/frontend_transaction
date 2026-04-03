@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TransactGuard — AI-Powered Transaction Anomaly Detection</title>
+  <meta name="description" content="TransactGuard uses an ensemble of Rule-Based, XGBoost, and Unsupervised ML models to detect fraudulent and anomalous financial transactions in real time." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav>
+    <div class="nav-logo">
+      <div class="logo-icon">🛡️</div>
+      <span>TransactGuard</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="#models">Models</a></li>
+      <li><a href="#demo">Demo</a></li>
+      <li><a href="#tech-stack">Tech Stack</a></li>
+    </ul>
+    <a href="#demo" class="nav-cta">Try Demo</a>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="hero-blob hero-blob-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="pulse"></span>
+        AI-Powered Fraud Intelligence
+      </div>
+
+      <h1>
+        Detect Financial Fraud<br/>
+        <span class="gradient-text">Before It Costs You</span>
+      </h1>
+
+      <p class="hero-sub">
+        TransactGuard combines three powerful anomaly detection strategies — 
+        rule-based heuristics, XGBoost machine learning, and unsupervised ensemble 
+        algorithms — to identify suspicious transactions with high precision.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="document.getElementById('demo').scrollIntoView({behavior:'smooth'})">
+          🚀 Try the Live Demo
+        </button>
+        <button class="btn-secondary" onclick="document.getElementById('models').scrollIntoView({behavior:'smooth'})">
+          📂 Explore Models
+        </button>
+      </div>
+
+      <div class="hero-visual">
+        <div class="radar-container">
+          <div class="radar-ring radar-ring-1"></div>
+          <div class="radar-ring radar-ring-2"></div>
+          <div class="radar-ring radar-ring-3"></div>
+          <div class="radar-ring radar-ring-4"></div>
+          <div class="radar-sweep"></div>
+          <div class="radar-dot radar-dot-1"></div>
+          <div class="radar-dot radar-dot-2"></div>
+          <div class="radar-dot radar-dot-3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS BAR ===================== -->
+  <div class="stats-bar">
+    <div class="stats-bar-inner">
+      <div class="stat-item reveal">
+        <div class="stat-value">3</div>
+        <div class="stat-label">Detection Models</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-1">
+        <div class="stat-value">6</div>
+        <div class="stat-label">Rule-Based Checks</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <div class="stat-value">12</div>
+        <div class="stat-label">Engineered Features</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <div class="stat-value">∞</div>
+        <div class="stat-label">CSV Compatibility</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section id="how-it-works">
+    <div style="text-align:center;">
+      <span class="section-label reveal">Process</span>
+      <h2 class="section-title reveal">How TransactGuard Works</h2>
+      <p class="section-sub reveal" style="margin: 0 auto;">
+        A fully automated pipeline from raw transaction CSV to fraud alerts — 
+        with zero manual configuration required.
+      </p>
+    </div>
+
+    <div class="steps">
+      <div class="step-card reveal reveal-delay-1">
+        <div class="step-number">01</div>
+        <div class="step-icon">📂</div>
+        <h3>Upload Transactions</h3>
+        <p>Provide any CSV file of transaction data — the system automatically maps columns for amount, timestamp, user ID, location, and category.</p>
+      </div>
+
+      <div class="step-card reveal reveal-delay-2">
+        <div class="step-number">02</div>
+        <div class="step-icon">🧠</div>
+        <h3>Multi-Model Analysis</h3>
+        <p>Three detection engines run in parallel: rule-based heuristics flag obvious violations, XGBoost scores ML-features, and the ensemble identifies statistical outliers.</p>
+      </div>
+
+      <div class="step-card reveal reveal-delay-3">
+        <div class="step-number">03</div>
+        <div class="step-icon">🚨</div>
+        <h3>Ranked Alerts</h3>
+        <p>Results are aggregated by voting. Each transaction receives a fraud score and confidence label — ranked so your team reviews the highest-risk cases first.</p>
+      </div>
+
+      <div class="step-card reveal reveal-delay-4">
+        <div class="step-number">04</div>
+        <div class="step-icon">📊</div>
+        <h3>Explainable Insights</h3>
+        <p>Every flag comes with a reason: unusual amount z-score, geographic impossibility, late-night timing, velocity spikes, or XGBoost feature importances.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MODELS ===================== -->
+  <section id="models">
+    <span class="section-label reveal">Detection Engine</span>
+    <h2 class="section-title reveal">Three Models, One Verdict</h2>
+    <p class="section-sub reveal">
+      Each model attacks fraud from a different angle. Together they form a 
+      layered defense that catches what individual algorithms miss.
+    </p>
+
+    <div class="models-grid">
+
+      <!-- Rule-Based Model -->
+      <div class="model-card rule reveal reveal-delay-1">
+        <div class="model-card-header">
+          <div class="model-icon">⚖️</div>
+          <div class="model-card-header-text">
+            <h3>Rule-Based Engine</h3>
+            <span class="model-tag">Deterministic</span>
+          </div>
+        </div>
+        <p class="model-desc">
+          Applies six handcrafted heuristic rules to flag transactions that 
+          obviously deviate from a user's established behaviour. No training required — 
+          works immediately on any dataset. Dynamic column mapping adapts to any CSV schema.
+        </p>
+        <ul class="model-features">
+          <li><span class="feature-check">✓</span> Amount Z-Score (deviation from user mean)</li>
+          <li><span class="feature-check">✓</span> Location Deviation (&gt; 500 km from home)</li>
+          <li><span class="feature-check">✓</span> Temporal Anomaly (unusual transaction hours)</li>
+          <li><span class="feature-check">✓</span> Velocity Check (&gt; 5 txns in 60 min window)</li>
+          <li><span class="feature-check">✓</span> Category Deviation (rare merchant types)</li>
+          <li><span class="feature-check">✓</span> Geographic Impossibility (&gt; 900 km/h speed)</li>
+        </ul>
+        <div class="technique-badges">
+          <span class="technique-badge">z-score</span>
+          <span class="technique-badge">haversine</span>
+          <span class="technique-badge">velocity</span>
+          <span class="technique-badge">rolling window</span>
+          <span class="technique-badge">dynamic mapping</span>
+        </div>
+      </div>
+
+      <!-- XGBoost Model -->
+      <div class="model-card xgboost reveal reveal-delay-2">
+        <div class="model-card-header">
+          <div class="model-icon">🤖</div>
+          <div class="model-card-header-text">
+            <h3>XGBoost Classifier</h3>
+            <span class="model-tag">Supervised ML</span>
+          </div>
+        </div>
+        <p class="model-desc">
+          Engineers 12 rich features from raw transaction data and trains a 
+          gradient-boosted classifier. Automatically selects supervised, 
+          semi-supervised, or unsupervised labeling based on what's available in the data. 
+          Handles class imbalance via <code>scale_pos_weight</code>.
+        </p>
+        <ul class="model-features">
+          <li><span class="feature-check">✓</span> 12 engineered features (temporal, amount, geo)</li>
+          <li><span class="feature-check">✓</span> Auto label-source selection (supervised / semi / unsup)</li>
+          <li><span class="feature-check">✓</span> Class-imbalance handling (scale_pos_weight)</li>
+          <li><span class="feature-check">✓</span> ROC-AUC, Confusion Matrix, Feature Importance</li>
+          <li><span class="feature-check">✓</span> Per-transaction fraud probability score</li>
+          <li><span class="feature-check">✓</span> Anomaly rate by hour-of-day analysis</li>
+        </ul>
+        <div class="technique-badges">
+          <span class="technique-badge">XGBoost</span>
+          <span class="technique-badge">feature engineering</span>
+          <span class="technique-badge">ROC-AUC</span>
+          <span class="technique-badge">train/test split</span>
+          <span class="technique-badge">imbalance handling</span>
+        </div>
+      </div>
+
+      <!-- Unsupervised Model -->
+      <div class="model-card unsup reveal reveal-delay-3">
+        <div class="model-card-header">
+          <div class="model-icon">🔬</div>
+          <div class="model-card-header-text">
+            <h3>Unsupervised Ensemble</h3>
+            <span class="model-tag">Zero Labels Needed</span>
+          </div>
+        </div>
+        <p class="model-desc">
+          Works on <em>any</em> CSV with numeric columns — no domain knowledge or 
+          labels required. Three diverse algorithms vote on each transaction; 
+          ≥ 2 votes marks it a high-confidence anomaly. Dynamically scales for large datasets.
+        </p>
+        <ul class="model-features">
+          <li><span class="feature-check">✓</span> Isolation Forest (high-dimensional isolation)</li>
+          <li><span class="feature-check">✓</span> DBSCAN with dynamic epsilon (density clusters)</li>
+          <li><span class="feature-check">✓</span> Local Outlier Factor (local density deviation)</li>
+          <li><span class="feature-check">✓</span> Ensemble voting (≥ 2/3 = High Confidence)</li>
+          <li><span class="feature-check">✓</span> PCA-based 2D visualization of anomalies</li>
+          <li><span class="feature-check">✓</span> Auto-scales for datasets &gt; 50,000 rows</li>
+        </ul>
+        <div class="technique-badges">
+          <span class="technique-badge">IsolationForest</span>
+          <span class="technique-badge">DBSCAN</span>
+          <span class="technique-badge">LOF</span>
+          <span class="technique-badge">PCA</span>
+          <span class="technique-badge">RobustScaler</span>
+          <span class="technique-badge">voting</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== INTERACTIVE DEMO ===================== -->
+  <div id="demo">
+    <div class="demo-inner">
+      <div class="demo-header">
+        <span class="section-label reveal">Interactive</span>
+        <h2 class="section-title reveal">Simulate a Transaction Analysis</h2>
+        <p class="section-sub reveal" style="margin: 0 auto;">
+          Enter transaction details below and watch all three models score it in real time.
+          <br/><em style="font-size:0.8rem; opacity:0.6;">(Simulation — no server required. Scores are computed from heuristic estimates.)</em>
+        </p>
+      </div>
+
+      <div class="demo-layout">
+
+        <!-- Form -->
+        <div class="demo-form-card reveal">
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="txn-amount">Transaction Amount ($)</label>
+              <input type="number" id="txn-amount" placeholder="e.g. 4500" min="1" value="250" />
+            </div>
+
+            <div class="form-group">
+              <label for="txn-hour">Hour of Day (0–23)</label>
+              <input type="number" id="txn-hour" placeholder="e.g. 3" min="0" max="23" value="14" />
+            </div>
+
+            <div class="form-group">
+              <label for="txn-user-avg">Your Usual Avg Spend ($)</label>
+              <input type="number" id="txn-user-avg" placeholder="e.g. 120" min="1" value="80" />
+            </div>
+
+            <div class="form-group">
+              <label for="txn-velocity">Txns in Last Hour</label>
+              <input type="number" id="txn-velocity" placeholder="e.g. 8" min="0" value="1" />
+            </div>
+
+            <div class="form-group">
+              <label for="txn-distance">Distance from Home (km)</label>
+              <input type="number" id="txn-distance" placeholder="e.g. 1200" min="0" value="15" />
+            </div>
+
+            <div class="form-group">
+              <label for="txn-speed">Travel Speed (km/h)</label>
+              <input type="number" id="txn-speed" placeholder="e.g. 1800" min="0" value="60" />
+            </div>
+
+            <div class="form-group full-width">
+              <label for="txn-category">Merchant Category</label>
+              <select id="txn-category">
+                <option value="grocery">Grocery</option>
+                <option value="gas_transport">Gas / Transport</option>
+                <option value="food_dining">Food & Dining</option>
+                <option value="entertainment">Entertainment</option>
+                <option value="health_fitness">Health & Fitness</option>
+                <option value="electronics" selected>Electronics</option>
+                <option value="travel">Travel</option>
+                <option value="shopping_net">Online Shopping</option>
+              </select>
+            </div>
+
+          </div>
+
+          <button class="analyze-btn" id="analyze-btn" onclick="analyzeTransaction()">
+            🔍 Run Anomaly Detection
+          </button>
+        </div>
+
+        <!-- Results -->
+        <div class="demo-results-card reveal reveal-delay-2">
+          <div>
+            <div class="results-title">Detection Results</div>
+            <div class="results-subtitle">Risk scores from each model (0 = safe, 100 = high risk)</div>
+          </div>
+
+          <!-- Rule-Based -->
+          <div class="model-result">
+            <div class="result-header">
+              <div class="result-name">
+                <span class="result-icon">⚖️</span>
+                Rule-Based Engine
+              </div>
+              <div class="result-score" id="rule-score-label" style="color: var(--accent-orange);">—</div>
+            </div>
+            <div class="score-bar-track">
+              <div class="score-bar-fill rule-fill" id="rule-bar"></div>
+            </div>
+            <div class="result-verdict" id="rule-verdict">Awaiting analysis...</div>
+          </div>
+
+          <!-- XGBoost -->
+          <div class="model-result">
+            <div class="result-header">
+              <div class="result-name">
+                <span class="result-icon">🤖</span>
+                XGBoost Classifier
+              </div>
+              <div class="result-score" id="xgb-score-label" style="color: var(--accent-purple);">—</div>
+            </div>
+            <div class="score-bar-track">
+              <div class="score-bar-fill xgb-fill" id="xgb-bar"></div>
+            </div>
+            <div class="result-verdict" id="xgb-verdict">Awaiting analysis...</div>
+          </div>
+
+          <!-- Unsupervised -->
+          <div class="model-result">
+            <div class="result-header">
+              <div class="result-name">
+                <span class="result-icon">🔬</span>
+                Unsupervised Ensemble
+              </div>
+              <div class="result-score" id="unsup-score-label" style="color: var(--accent-teal);">—</div>
+            </div>
+            <div class="score-bar-track">
+              <div class="score-bar-fill unsup-fill" id="unsup-bar"></div>
+            </div>
+            <div class="result-verdict" id="unsup-verdict">Awaiting analysis...</div>
+          </div>
+
+          <!-- Final Verdict -->
+          <div class="verdict-box" id="verdict-box">
+            <div class="verdict-emoji" id="verdict-emoji">🔍</div>
+            <div class="verdict-label" id="verdict-label">Run analysis to see verdict</div>
+            <div class="verdict-sub" id="verdict-sub">Fill in the form and click "Run Anomaly Detection"</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== TECH STACK ===================== -->
+  <section id="tech-stack">
+    <span class="section-label reveal">Built With</span>
+    <h2 class="section-title reveal">Technology Stack</h2>
+    <p class="section-sub reveal" style="margin: 0 auto;">
+      Production-grade libraries powering every detection pipeline.
+    </p>
+
+    <div class="tech-grid">
+      <div class="tech-pill reveal reveal-delay-1"><span class="tech-pill-icon">🐍</span> Python 3.x</div>
+      <div class="tech-pill reveal reveal-delay-1"><span class="tech-pill-icon">🐼</span> Pandas</div>
+      <div class="tech-pill reveal reveal-delay-1"><span class="tech-pill-icon">🔢</span> NumPy</div>
+      <div class="tech-pill reveal reveal-delay-2"><span class="tech-pill-icon">🤖</span> XGBoost</div>
+      <div class="tech-pill reveal reveal-delay-2"><span class="tech-pill-icon">🧬</span> Scikit-learn</div>
+      <div class="tech-pill reveal reveal-delay-2"><span class="tech-pill-icon">📉</span> Matplotlib</div>
+      <div class="tech-pill reveal reveal-delay-3"><span class="tech-pill-icon">🎨</span> Seaborn</div>
+      <div class="tech-pill reveal reveal-delay-3"><span class="tech-pill-icon">🌲</span> IsolationForest</div>
+      <div class="tech-pill reveal reveal-delay-3"><span class="tech-pill-icon">🔵</span> DBSCAN</div>
+      <div class="tech-pill reveal reveal-delay-4"><span class="tech-pill-icon">🎯</span> LOF</div>
+      <div class="tech-pill reveal reveal-delay-4"><span class="tech-pill-icon">📐</span> PCA</div>
+      <div class="tech-pill reveal reveal-delay-4"><span class="tech-pill-icon">⚖️</span> RobustScaler</div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <p>
+      Built for <span>Project Hack</span> · Transaction Anomaly Detection System ·
+      3 Models · Rule-Based · XGBoost · Unsupervised Ensemble
+    </p>
+  </footer>
+
+  <!-- ===================== JAVASCRIPT ===================== -->
+  <script>
+    /* ---- Scroll reveal ---- */
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          revealObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    /* ---- Heuristic simulation engine ---- */
+    function analyzeTransaction() {
+      const amount    = parseFloat(document.getElementById('txn-amount').value)    || 0;
+      const hour      = parseInt(document.getElementById('txn-hour').value)        || 0;
+      const userAvg   = parseFloat(document.getElementById('txn-user-avg').value)  || 1;
+      const velocity  = parseInt(document.getElementById('txn-velocity').value)    || 0;
+      const distance  = parseFloat(document.getElementById('txn-distance').value)  || 0;
+      const speed     = parseFloat(document.getElementById('txn-speed').value)     || 0;
+      const category  = document.getElementById('txn-category').value;
+
+      const btn = document.getElementById('analyze-btn');
+      btn.textContent = '⏳ Analyzing...';
+      btn.disabled = true;
+
+      // --- Rule-Based Score ---
+      let ruleFlags = 0;
+      const ruleReasons = [];
+
+      const amtZScore = Math.abs((amount - userAvg) / Math.max(userAvg * 0.4, 1));
+      if (amtZScore > 3) { ruleFlags++; ruleReasons.push(`Unusual amount (${amtZScore.toFixed(1)}σ from mean)`); }
+
+      if (distance > 500) { ruleFlags++; ruleReasons.push(`Location ${distance.toFixed(0)} km from home`); }
+
+      if (hour >= 0 && hour <= 4) { ruleFlags++; ruleReasons.push(`Late-night transaction (${hour}:00)`); }
+
+      if (velocity > 5) { ruleFlags++; ruleReasons.push(`${velocity} transactions in last hour`); }
+
+      const rareCategories = ['electronics', 'travel'];
+      if (rareCategories.includes(category)) { ruleFlags++; ruleReasons.push(`Unusual category: ${category}`); }
+
+      if (speed > 900) { ruleFlags++; ruleReasons.push(`Impossible travel speed: ${speed.toFixed(0)} km/h`); }
+
+      const ruleScore = Math.min(Math.round((ruleFlags / 6) * 100), 100);
+
+      // --- XGBoost Score (ML heuristic simulation) ---
+      let xgbScore = 0;
+      xgbScore += Math.min(amtZScore * 10, 40);                           // amount_z_score
+      xgbScore += (hour <= 4 || hour >= 23) ? 15 : 0;                    // is_night
+      xgbScore += velocity > 3 ? Math.min(velocity * 3, 20) : 0;         // txn_count_1h
+      xgbScore += distance > 200 ? Math.min(distance / 50, 20) : 0;      // location_distance_km
+      xgbScore += speed > 400 ? 15 : 0;                                   // geo_impossible feature
+      xgbScore += rareCategories.includes(category) ? 8 : 0;             // category_encoded
+      xgbScore = Math.min(Math.round(xgbScore), 100);
+
+      // --- Unsupervised Score (ensemble simulation) ---
+      let ifoVote = 0, dbscanVote = 0, lofVote = 0;
+
+      // Isolation Forest — reacts to extremes in any dimension
+      const normalizedAmount = amount / Math.max(userAvg, 1);
+      if (normalizedAmount > 4 || normalizedAmount < 0.05) ifoVote = 1;
+      if (speed > 500 || distance > 800) ifoVote = 1;
+
+      // DBSCAN — low-density points (rare combinations)
+      if (ruleFlags >= 3) dbscanVote = 1;
+
+      // LOF — local density
+      if (amtZScore > 2.5 && (hour <= 4 || distance > 300)) lofVote = 1;
+
+      const votes = ifoVote + dbscanVote + lofVote;
+      const unsupScore = Math.min(Math.round((votes / 3) * 100 + (ruleFlags * 5)), 100);
+
+      // Animate after short delay
+      setTimeout(() => {
+        setScore('rule', ruleScore, ruleReasons, 'rule-fill', 'rule-score-label', 'rule-verdict', 60);
+        setScore('xgb', xgbScore, [], 'xgb-fill', 'xgb-score-label', 'xgb-verdict', 55);
+        setScore('unsup', unsupScore, [], 'unsup-fill', 'unsup-score-label', 'unsup-verdict', 50);
+
+        const avgScore = Math.round((ruleScore + xgbScore + unsupScore) / 3);
+        updateVerdict(avgScore, ruleReasons, votes);
+
+        btn.textContent = '🔍 Run Anomaly Detection';
+        btn.disabled = false;
+      }, 600);
+    }
+
+    function setScore(model, score, reasons, barId, labelId, verdictId, threshold) {
+      const bar     = document.getElementById(barId);
+      const label   = document.getElementById(labelId);
+      const verdict = document.getElementById(verdictId);
+
+      label.textContent = score + '%';
+      bar.style.width   = score + '%';
+
+      const risk = score >= threshold ? '🔴 High Risk' : score >= threshold * 0.5 ? '🟡 Moderate' : '🟢 Likely Safe';
+
+      if (model === 'rule') {
+        verdict.textContent = reasons.length > 0
+          ? `Flags: ${reasons.slice(0, 2).join(' · ')}`
+          : '✅ No rule violations detected';
+      } else if (model === 'xgb') {
+        verdict.textContent = `${risk} — Fraud probability: ${score}%`;
+      } else {
+        const ensembleVotes = Math.round(score / 33.3);
+        verdict.textContent = `${risk} — ${ensembleVotes}/3 models flagged this transaction`;
+      }
+    }
+
+    function updateVerdict(avgScore, reasons, ensVotes) {
+      const box    = document.getElementById('verdict-box');
+      const emoji  = document.getElementById('verdict-emoji');
+      const label  = document.getElementById('verdict-label');
+      const sub    = document.getElementById('verdict-sub');
+
+      box.classList.remove('fraud', 'safe');
+
+      if (avgScore >= 55) {
+        box.classList.add('fraud');
+        emoji.textContent = '🚨';
+        label.textContent = 'HIGH RISK — Probable Fraud';
+        sub.textContent   = reasons.length > 0
+          ? `Key triggers: ${reasons.slice(0, 3).join(' · ')}`
+          : 'Multiple models flagged this transaction. Manual review recommended.';
+      } else if (avgScore >= 30) {
+        emoji.textContent = '⚠️';
+        label.textContent = 'MODERATE RISK — Review Advised';
+        sub.textContent   = 'Some anomalous patterns detected. Monitor this account.';
+      } else {
+        box.classList.add('safe');
+        emoji.textContent = '✅';
+        label.textContent = 'LOW RISK — Transaction Appears Legitimate';
+        sub.textContent   = 'All three models indicate normal behaviour patterns.';
+      }
+    }
+
+    /* ---- Show default state message on load ---- */
+    window.addEventListener('load', () => {
+      // Pre-populate with default safe values so bars show 0 until user clicks
+      document.getElementById('rule-bar').style.width = '0%';
+      document.getElementById('xgb-bar').style.width = '0%';
+      document.getElementById('unsup-bar').style.width = '0%';
+    });
+  </script>
+
+</body>
+</html>
